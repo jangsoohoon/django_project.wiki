@@ -11,10 +11,11 @@ django-admin
 ```
 django-admin startproject django_project
 this project has
-__init__.py
-settings.py
-urls.py
-wsgi.py
+django_project
+    __init__.py
+    settings.py
+    urls.py
+    wsgi.py
 manage.py
 ```
 
